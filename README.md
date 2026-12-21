@@ -5,6 +5,7 @@
 ### ⚡ Experience Highlights
 
 **Monthly processing job: 4 hours (up to 6 hours under peak load) → ~30 minutes**
+
 The original logic looped through the data **day by day** and aggregated the month at the end. I redesigned it to process the **full month in one set-based pass**, removing the day-by-day loop entirely.
 
 **🏦 Banking data project**
