@@ -1,76 +1,47 @@
-## About me 👦
- Hi there, I'm **Tran Huu Tien** 👋
+## Hi, I'm Tran Huu Tien (Lucas) 👋
 
-As a **Data Engineer**, I specialize in designing, building, and optimizing data pipelines that enable fast and accurate decision-making. With strong expertise in SQL, I have consistently improved data processing speeds and ensured high-quality data flow across systems, particularly in the realm of large-scale data handling and performance tuning.
+**Database Developer (SQL Server)** focused on stored procedures, query performance, ETL and data migration, working with **AWS (Redshift, Glue, S3)** for cloud data pipelines and reporting.
 
-### Key Skills & Expertise:
+### ⚡ Experience Highlights
 
-- **SQL Expertise**: Advanced SQL query writing, query optimization, indexing, and performance tuning to handle large datasets and reduce query execution times.
+**Monthly processing job: 4 hours (up to 6 hours under peak load) → ~30 minutes**
+The original logic looped through the data **day by day** and aggregated the month at the end. I redesigned it to process the **full month in one set-based pass**, removing the day-by-day loop entirely.
 
-- **Data Engineering**: Building and optimizing ETL pipelines, designing scalable data workflows, and automating data processing tasks.
-  
-- **Cloud Platforms**: GCP, Azure
+**🏦 Banking data project**
+- Built **Oracle stored procedures** to process **monthly bank data dumps**, loading cleaned data into the main database used as the source for **monthly and annual analytics reporting**.
+- Business areas: **Payments, Deposits, Treasury (Kondor+: money market, FX, bond deals)**.
+- Maintained a **legacy C# reporting system**: switched report data sources, updated existing code and implemented **new calculation formulas**.
 
-- **Data Processing**: Data Optimization, Workflow Automation, Big Data Handling
+### 🛠️ What I work on
+- **Stored procedures**: writing, refactoring and fixing complex T-SQL / PL-SQL
+- **Query performance tuning**: execution plans, indexing, SARGable rewrites, parameter sniffing, set-based logic
+- **ETL & data migration**: staging, schema mapping, data validation and reconciliation between systems
+- **Cloud data warehouse**: Amazon Redshift stored procedures and **materialized views** for client reporting
+- **AWS pipelines**: Glue jobs (Python/PySpark) moving data through S3 layers
 
-- **Technologies**: SQL Server, Airflow, Python, Crystal Reports, C#
+### 📂 Projects
+| Project | What it shows |
+|---|---|
+| [Fashion_ETL_Demo](https://github.com/LucasAnalyst/Fashion_ETL_Demo) | SSIS ETL: staging → data warehouse dimensions, daily master package |
+| [Airflow_Azure](https://github.com/LucasAnalyst/Airflow_Azure) | Airflow pipeline loading data into Azure SQL Database (self-learning project) |
+| [Sales_Dashboard](https://github.com/LucasAnalyst/Sales_Dashboard) | Power BI dashboard with drill-down |
 
-- **Reporting Tools**: Power BI, Crystal Reports, Tableau
+### 🧭 My Journey
+- **Data Analytics**: Python, pandas, Power BI ([Cyclistic](https://github.com/LucasAnalyst/CaseStudy_Cyclistic), [Udemy](https://github.com/LucasAnalyst/Udemy-Courses-Analysis), [Netflix](https://github.com/LucasAnalyst/Netflix_Growth), [Retail](https://github.com/LucasAnalyst/RetailsAnalysis))
+- **SQL & ETL**: Oracle, SQL Server, SSIS, Airflow ([Fashion_ETL_Demo](https://github.com/LucasAnalyst/Fashion_ETL_Demo), [Airflow_Azure](https://github.com/LucasAnalyst/Airflow_Azure))
+- **Now**: SQL Server stored procedures & performance tuning in production; Redshift and AWS data engineering
 
-### 🔍 Current Roles & Key Skills Gained:
-#### 1. **ETL Pipeline Development & Optimization**  
-**Role**: Data Engineer  
-**Skills Gained**:
-- Designed and optimized **ETL pipelines** for large-scale data aggregation and processing.
-- Improved **SQL query performance**, reducing monthly processing time from **4 hours** to **30 minutes** for high-volume datasets.
-- Ensured efficient data flow between systems, enhancing **data reliability** and reducing errors.
-- Applied best practices in **data transformation** and **data cleaning** to ensure consistency and accuracy.
+### 💻 Tech
+- **Strong:** SQL Server (T-SQL, stored procedures, query tuning), Oracle (stored procedures), SSIS, Python
+- **Hands-on:** Amazon Redshift (stored procedures, materialized views), AWS Glue (PySpark), Amazon S3, C# (legacy reporting system), Airflow, Azure SQL (project), Microsoft Fabric (2025), Google BigQuery (course projects)
+- **Exposure:** AWS Athena, Lambda, Step Functions
+- **Familiar:** Power BI, Tableau, Crystal Reports
+- **Tools:** SSMS, VS Code, DBeaver
+- **Domains:** Banking (Payments, Deposits, Treasury), Automotive retail
 
-#### 2. **Reporting & Query Optimization**  
-**Role**: SQL Developer / Report Developer  
-**Skills Gained**:
-- Developed and optimized reports using **Crystal Reports** and **SQL**.
-- Focused on **SQL performance tuning** and **query optimization**, reducing report generation time and improving operational efficiency.
-- Enhanced reporting accuracy and reduced errors through careful **data validation** and **aggregation**.
-- Collaborated with stakeholders to ensure reports met business needs and provided actionable insights.
-
-#### 3. **Data Integration & Cloud Solutions**  
-**Role**: Data Engineer  
-**Skills Gained**:
-- Integrated data from multiple systems (e.g., **finance**, **HR**, **transactional systems**) into a centralized data warehouse.
-- Leveraged **Azure** and **Google Cloud** for cloud-based data processing and automation, ensuring scalability and reliability of data solutions.
-- Used **SQL** and cloud tools for **data orchestration**, ensuring smooth data movement across different cloud environments.
-- Actively learned and implemented **cloud technologies** to enhance data pipeline workflows in cloud-based environments.
-  
-### 🌱 What I'm currently learning:
-- Cloud Technologies: Azure and Google Cloud (focused on advanced analytics)
-
-- Advanced Data Engineering Techniques: Focus on ETL optimizations, SQL performance tuning, and data warehousing
-
-- Technical Communication: Improving skills to clearly communicate complex data concepts to non-technical teams
-  
-### 📫 How to reach me:
-
-- [LinkedIn](https://www.linkedin.com/in/lucas-tran-496847244/)
-- [Email: lucastran268@gmail.com](mailto:lucastran268@gmail.com)
-
-### 💻 Tools & Technologies:
-- Languages: SQL, Python, C#, R
-
-- Cloud Platforms: Azure, Google Cloud (currently learning)
-
-- Data Tools: Power BI, Tableau, Crystal Reports, Airflow
-
-- Other Tools: Visual Studio Code, Figma
-
-<!--
-## 📈 GitHub stats:
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=LucasAnalyst&show_icons=true&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
--->>
-
-
-## 🏆 Certifications:
-
+### 🏆 Certifications
 - [Google Data Analytics Certificate](https://www.coursera.org/account/accomplishments/specialization/certificate/4YFA6C82ER9D)
-- Currently pursuing **Google Advanced Data Analytics** certification.
-- [SQL (Advanced) Certificate](https://www.hackerrank.com/certificates/iframe/32a10066e6de)
+- [SQL (Advanced) – HackerRank](https://www.hackerrank.com/certificates/iframe/32a10066e6de)
+
+### 📫 Contact
+[LinkedIn](https://www.linkedin.com/in/lucas-tran-496847244/)
