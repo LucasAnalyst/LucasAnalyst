@@ -24,12 +24,11 @@ The original logic looped through the data **day by day** and aggregated the mon
 | Project | What it shows |
 |---|---|
 | [Fashion_ETL_Demo](https://github.com/LucasAnalyst/Fashion_ETL_Demo) | SSIS ETL: staging → data warehouse dimensions, daily master package |
-| [Airflow_Azure](https://github.com/LucasAnalyst/Airflow_Azure) | Airflow pipeline loading data into Azure SQL Database (self-learning project) |
 | [Sales_Dashboard](https://github.com/LucasAnalyst/Sales_Dashboard) | Power BI dashboard with drill-down |
 
 ### 🧭 My Journey
 - **Data Analytics**: Python, pandas, Power BI ([Cyclistic](https://github.com/LucasAnalyst/CaseStudy_Cyclistic), [Udemy](https://github.com/LucasAnalyst/Udemy-Courses-Analysis), [Netflix](https://github.com/LucasAnalyst/Netflix_Growth), [Retail](https://github.com/LucasAnalyst/RetailsAnalysis))
-- **SQL & ETL**: Oracle, SQL Server, SSIS, Airflow ([Fashion_ETL_Demo](https://github.com/LucasAnalyst/Fashion_ETL_Demo), [Airflow_Azure](https://github.com/LucasAnalyst/Airflow_Azure))
+- **SQL & ETL**: Oracle, SQL Server, SSIS, Airflow ([Fashion_ETL_Demo](https://github.com/LucasAnalyst/Fashion_ETL_Demo)
 - **Now**: SQL Server stored procedures & performance tuning in production; Redshift and AWS data engineering
 
 ### 💻 Tech
